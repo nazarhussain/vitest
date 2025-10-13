@@ -69,7 +69,7 @@ export function createThreadsPool(
   const minThreads = vitest.config.watch
     ? Math.min(recommendedCount, maxThreads)
     // avoid recreating forks when tests are finished
-    : 0
+    : 1
 
   const options: TinypoolOptions = {
     filename: resolve(vitest.distPath, 'worker-base.js'),

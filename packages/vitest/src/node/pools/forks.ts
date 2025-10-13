@@ -88,7 +88,7 @@ export function createForksPool(
   const minThreads = vitest.config.watch
     ? Math.min(recommendedCount, maxThreads)
     // avoid recreating threads when tests are finished
-    : 0
+    : 1
 
   const options: TinypoolOptions = {
     runtime: 'child_process',
